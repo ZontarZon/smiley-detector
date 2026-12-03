@@ -295,6 +295,17 @@ export default function Home() {
           and very small faces, for which more data augmentation and/or more
           data for the dataset could be introduced to improve the model.
         </p>
+
+        <button
+          onClick={() =>
+            window.open(
+              "https://github.com/ZontarZon/smiley-detector",
+              "_blank",
+            )
+          }
+        >
+          View the source code
+        </button>
       </main>
     </div>
   );
